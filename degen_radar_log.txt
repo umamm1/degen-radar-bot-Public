@@ -1,0 +1,1312 @@
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 27 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 4 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[15/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[16/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[17/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[18/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[19/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[22/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[23/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[24/30] Token 0xd63F21E7f4205d59c5b486273C42e261d5CD4d1d di base
+  Dapat 5 pool untuk base:0xd63F21E7f4205d59c5b486273C42e261d5CD4d1d
+[25/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[26/30] Token 9QQHTTxquWQd6eFBrhDGhggKytxRQ6y4xwQxvsdspump di solana
+  Dapat 4 pool untuk solana:9QQHTTxquWQd6eFBrhDGhggKytxRQ6y4xwQxvsdspump
+[27/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[28/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[29/30] Token ChHeuhbXXZ1bdewMmMuZaAQ3WnzEtVsDcoY2hon4pump di solana
+  Dapat 2 pool untuk solana:ChHeuhbXXZ1bdewMmMuZaAQ3WnzEtVsDcoY2hon4pump
+[30/30] Token 3Ne3QbgkAzCFydvGLYy68s9WLfnAWHuX7uPY5nkjpump di solana
+  Dapat 2 pool untuk solana:3Ne3QbgkAzCFydvGLYy68s9WLfnAWHuX7uPY5nkjpump
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 33 pool
+Data tersimpan ke dex_boosted_filtered_20251127_232231.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 325, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 316, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 249, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 35, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 27 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 4 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[15/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[16/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[17/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[18/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[19/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[22/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[23/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[24/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[25/30] Token 9QQHTTxquWQd6eFBrhDGhggKytxRQ6y4xwQxvsdspump di solana
+  Dapat 4 pool untuk solana:9QQHTTxquWQd6eFBrhDGhggKytxRQ6y4xwQxvsdspump
+[26/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[27/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[28/30] Token ChHeuhbXXZ1bdewMmMuZaAQ3WnzEtVsDcoY2hon4pump di solana
+  Dapat 2 pool untuk solana:ChHeuhbXXZ1bdewMmMuZaAQ3WnzEtVsDcoY2hon4pump
+[29/30] Token 3Ne3QbgkAzCFydvGLYy68s9WLfnAWHuX7uPY5nkjpump di solana
+  Dapat 2 pool untuk solana:3Ne3QbgkAzCFydvGLYy68s9WLfnAWHuX7uPY5nkjpump
+[30/30] Token b2RyARTRPGTtXPKC4anmxRQQCJ5QdFxjBaoHSWFdaos di solana
+  Dapat 2 pool untuk solana:b2RyARTRPGTtXPKC4anmxRQQCJ5QdFxjBaoHSWFdaos
+Total pool terkumpul: 107
+Filter kualitas: 107 -> 32 pool
+Data tersimpan ke dex_boosted_filtered_20251127_233106.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 325, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 316, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 249, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 35, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 30 pool
+Data tersimpan ke dex_boosted_filtered_20251128_011715.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 30 pool
+Data tersimpan ke dex_boosted_filtered_20251128_012106.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 30 pool
+Data tersimpan ke dex_boosted_filtered_20251128_012216.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 30 pool
+Data tersimpan ke dex_boosted_filtered_20251128_012717.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 29 pool
+Data tersimpan ke dex_boosted_filtered_20251128_013216.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 29 pool
+Data tersimpan ke dex_boosted_filtered_20251128_013717.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 29 pool
+Data tersimpan ke dex_boosted_filtered_20251128_014216.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[8/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[9/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[10/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[11/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[12/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[13/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[14/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 29 pool
+Data tersimpan ke dex_boosted_filtered_20251128_014723.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[15/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[16/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 29 pool
+Data tersimpan ke dex_boosted_filtered_20251128_015219.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[15/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[16/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 29 pool
+Data tersimpan ke dex_boosted_filtered_20251128_015719.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[22/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 31 pool
+Data tersimpan ke dex_boosted_filtered_20251128_020217.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[22/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 30 pool
+Data tersimpan ke dex_boosted_filtered_20251128_020718.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[22/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 31 pool
+Data tersimpan ke dex_boosted_filtered_20251128_021217.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+Ambil 30 token boost (sebelum limit).
+[1/30] Token GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF di solana
+  Dapat 26 pool untuk solana:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF
+[2/30] Token 8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump di solana
+  Dapat 4 pool untuk solana:8sizvUemn7kaaWrxzZxAXjEYprx1zjnLkDzxypkjpump
+[3/30] Token HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump di solana
+  Dapat 3 pool untuk solana:HtDcdGXRvgUnx39kkRuWoBECjE8PK3TTRmojmKqYpump
+[4/30] Token 25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump di solana
+  Dapat 2 pool untuk solana:25WRenDCtizwgN42yTRYZzuH7GqJvEoCrWXDEDVZpump
+[5/30] Token 0x10be27995F4A08d12B3D191C0407aC41d2Ec4444 di bsc
+  Dapat 2 pool untuk bsc:0x10be27995F4A08d12B3D191C0407aC41d2Ec4444
+[6/30] Token 8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump di solana
+  Dapat 3 pool untuk solana:8keDJqai9MzaPnFndXb8vqvvh5LUeAa8f8pdQYXBpump
+[7/30] Token E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump di solana
+  Dapat 3 pool untuk solana:E8DcZ17ayMbw8V55JmdDUShmRAaK95pnhWvFQvxypump
+[8/30] Token x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp di solana
+  Dapat 4 pool untuk solana:x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[9/30] Token JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump di solana
+  Dapat 2 pool untuk solana:JE76BaCJK9k4EDHLQwvGeix5o6KZUcTwmkyLrqVopump
+[10/30] Token ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV di solana
+  Dapat 5 pool untuk solana:ARBS9wrUii3KftkTbLF2jkSTV9aTDBfegCcZXw3nFcHV
+[11/30] Token 6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump di solana
+  Dapat 4 pool untuk solana:6izGvyARJaQKGGjaswNkHRRJgHyLMe1MCjREmbMgpump
+[12/30] Token BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump di solana
+  Dapat 5 pool untuk solana:BmQ3o2V3g2qJ46SQKM24fZtrcjc1cc4WXwbHvMd9pump
+[13/30] Token 2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d di solana
+  Dapat 2 pool untuk solana:2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d
+[14/30] Token 4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump di solana
+  Dapat 3 pool untuk solana:4GL7u4Z6rX93ctEMQMWisoSV7NqBSbaKT2ap4q46pump
+[15/30] Token 9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump di solana
+  Dapat 1 pool untuk solana:9YdvrMsW3qsfa2sRUEgsdMtC4wswGHNbDNWFg4wrpump
+[16/30] Token 9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump di solana
+  Dapat 1 pool untuk solana:9TRJzEn3sXs4BwwiVDxadoyhxCnC4Um4b4hjGDmmpump
+[17/30] Token 4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump di solana
+  Dapat 2 pool untuk solana:4wVtRm2CExz1CN3jp8ujNNhiCSKMVerdYPTXTby4pump
+[18/30] Token FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump di solana
+  Dapat 1 pool untuk solana:FyPztJwAnAk3pG6VhUKfrgyqRjmtyFWynQovb8dhpump
+[19/30] Token AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump di solana
+  Dapat 5 pool untuk solana:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump
+[20/30] Token 0xE3a8DBC95080B653831291fa491b5cF41FA81b8C di bsc
+  Dapat 1 pool untuk bsc:0xE3a8DBC95080B653831291fa491b5cF41FA81b8C
+[21/30] Token 0xFf8104251E7761163faC3211eF5583FB3F8583d6 di base
+  Dapat 9 pool untuk base:0xFf8104251E7761163faC3211eF5583FB3F8583d6
+[22/30] Token 65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump di solana
+  Dapat 1 pool untuk solana:65aP2yHMZ6RxZpXn3iHhfBRnzCpwbZeVDTXAoi1gpump
+[23/30] Token 0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA di base
+  Dapat 2 pool untuk base:0xE8f802B0cb13ADF1a4333B541D4D3f703b8a69FA
+[24/30] Token EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge di solana
+  Dapat 1 pool untuk solana:EFCoNf7N8vSEAkjkXMhvXTN9EvrsSWwNHbb9qAFfrge
+[25/30] Token 0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F di base
+  Dapat 1 pool untuk base:0xf0197f10eA542A67914eCC0eC5304Dc9df1fAf6F
+[26/30] Token 9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump di solana
+  Dapat 6 pool untuk solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump
+[27/30] Token Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump di solana
+  Dapat 6 pool untuk solana:Fs8d6d9SQdufJjYXvokW3kqhRP3YTwEFHyWLG5q4pump
+[28/30] Token BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump di solana
+  Dapat 1 pool untuk solana:BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump
+[29/30] Token E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump di solana
+  Dapat 3 pool untuk solana:E376BGTFTLYgAcUuVPGMHpiaQH3mGbteQQfRLDzWpump
+[30/30] Token 9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk di solana
+  Dapat 1 pool untuk solana:9y72pdGLS9dEeMSh8Dz2rZcLKVWkLNv9fnuyycRDxtEk
+Total pool terkumpul: 110
+Filter kualitas: 110 -> 31 pool
+Data tersimpan ke dex_boosted_filtered_20251128_021717.csv
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 489, in <module>
+    main()
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 480, in main
+    send_summary(df_scored)
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 345, in send_summary
+    tg_send("\n".join(lines))
+  File "C:\Users\ASUS\OneDrive\Documents\degen_radar\degen_radar.py", line 43, in tg_send
+    print("Pesan Telegram terkirim \u2705")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 24: character maps to <undefined>
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_022212.csv (rows: 91)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_022716.csv (rows: 91)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_023216.csv (rows: 91)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_023717.csv (rows: 92)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_024215.csv (rows: 92)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_024716.csv (rows: 92)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_025216.csv (rows: 92)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_025716.csv (rows: 92)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
+[%date% %time%] ==== START RUN ==== 
+[INFO] Mulai scan DexScreener boosted tokens...
+[INFO] Dapat 30 token boosted.
+[INFO] Data tersimpan di: dex_boosted_filtered_20251128_030216.csv (rows: 92)
+[INFO] Pesan Telegram terkirim.
+[%date% %time%] ==== END RUN (exit %errorlevel%) ==== 
